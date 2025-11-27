@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://www.tesla.com/search",
+    "params": [
+      "q",
+      "page"
+    ]
+  },
+  {
+    "url": "https://www.tesla.com/inventory",
+    "params": [
+      "model",
+      "zip",
+      "range"
+    ]
+  }
+]

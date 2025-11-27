@@ -1,0 +1,3 @@
+@echo off
+echo Mock httpx running...
+type nul > %4

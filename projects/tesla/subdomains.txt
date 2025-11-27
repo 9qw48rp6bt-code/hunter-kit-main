@@ -1,0 +1,4 @@
+www.tesla.com
+shop.tesla.com
+auth.tesla.com
+api.tesla.com

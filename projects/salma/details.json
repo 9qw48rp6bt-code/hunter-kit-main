@@ -1,0 +1,47 @@
+{
+  "updatedAt": "2025-11-23T22:10:30.305Z",
+  "name": "salma",
+  "domain": "salma.com",
+  "liveDomains": {
+    "result": 0,
+    "run": true,
+    "filePath": "",
+    "date": "Mon, 24 Nov 2025 21:36:40 GMT"
+  },
+  "js": {
+    "result": 8,
+    "run": true,
+    "filePath": "",
+    "date": "Mon, 24 Nov 2025 21:36:38 GMT"
+  },
+  "findSecrets": {
+    "result": 0,
+    "run": true,
+    "filePath": "",
+    "date": "Mon, 24 Nov 2025 21:36:47 GMT"
+  },
+  "extraLinks": {
+    "result": 0,
+    "run": true,
+    "filePath": "",
+    "date": "Mon, 24 Nov 2025 21:36:48 GMT"
+  },
+  "screens": {
+    "result": 0,
+    "run": true,
+    "filePath": "",
+    "date": "Mon, 24 Nov 2025 21:36:34 GMT"
+  },
+  "archive": {
+    "result": 10,
+    "run": true,
+    "filePath": "",
+    "date": "Mon, 24 Nov 2025 21:36:40 GMT"
+  },
+  "params": {
+    "result": 5,
+    "run": true,
+    "filePath": "",
+    "date": "Mon, 24 Nov 2025 21:36:42 GMT"
+  }
+}

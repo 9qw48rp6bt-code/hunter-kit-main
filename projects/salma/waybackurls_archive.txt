@@ -1,0 +1,10 @@
+https://example.com/
+https://example.com/about
+https://example.com/contact
+https://example.com/products
+https://example.com/blog/post-1
+https://example.com/blog/post-2
+https://example.com/services
+https://example.com/team
+https://example.com/careers
+https://example.com/privacy

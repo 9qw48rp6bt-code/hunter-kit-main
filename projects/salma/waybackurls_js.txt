@@ -1,0 +1,8 @@
+https://example.com/assets/js/main.js
+https://example.com/static/bundle.min.js
+https://cdn.example.com/libs/jquery-3.6.0.min.js
+https://example.com/js/app.js
+https://example.com/scripts/analytics.js
+https://static.example.com/vendor/bootstrap.min.js
+https://example.com/js/components/header.js
+https://example.com/assets/scripts/utils.js

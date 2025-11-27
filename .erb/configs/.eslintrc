@@ -1,0 +1,7 @@
+{
+  "rules": {
+    "no-console": 1,
+    "global-require": 1,
+    "import/no-dynamic-require": 1
+  }
+}

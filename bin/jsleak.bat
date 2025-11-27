@@ -1,0 +1,3 @@
+@echo off
+echo Mock jsleak running...
+type nul > %4

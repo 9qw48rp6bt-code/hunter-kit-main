@@ -1,0 +1,5 @@
+https://example.com/?search=test&category=security
+https://example.com/page?id=123&sort=asc
+https://example.com/api?token=abc123&format=json
+https://example.com/search?q=penetration+testing&lang=en
+https://example.com/product?sku=ABC-001&color=red&size=M

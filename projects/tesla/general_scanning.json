@@ -1,0 +1,16 @@
+{
+  "results": [
+    {
+      "template-id": "demo-xss-header",
+      "info": {
+        "name": "Demo XSS-Protection Header",
+        "severity": "low",
+        "description": "Sample record used only for UI demo."
+      },
+      "host": "https://www.tesla.com",
+      "path": "/",
+      "matched-at": "https://www.tesla.com/",
+      "timestamp": "2025-01-01T00:00:00Z"
+    }
+  ]
+}
